@@ -13,7 +13,7 @@ This repository is separate from the owner's private source repository. It conta
 
 ## Downloads
 
-Open [Releases](../../releases) and download the attached delivery files. Do not use GitHub's automatically generated **Source code** ZIP as an application installer.
+Open [Releases](https://github.com/qeueue4-blip/TMDF-Publishing-Handoff/releases/tag/v2.9.0-handoff) and download the attached delivery files. Do not use GitHub's automatically generated **Source code** ZIP as an application installer.
 
 ## Publisher instructions
 
