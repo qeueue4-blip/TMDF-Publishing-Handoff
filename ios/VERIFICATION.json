@@ -1,0 +1,15 @@
+{
+  "archiveBuildSucceeded": true,
+  "bundleIdentifier": "com.recoverycity.tmdf",
+  "version": "2.9.0",
+  "build": "41",
+  "minimumIOS": "15.0",
+  "sdk": "iphoneos27.3",
+  "architecture": "arm64",
+  "distributionSigned": false,
+  "personalProvisioningProfileIncluded": false,
+  "applicationSourceIncluded": false,
+  "privateSigningKeysIncluded": false,
+  "paidTeamExportValidated": false,
+  "newArchiveDeviceTested": false
+}
