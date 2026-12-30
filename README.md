@@ -1,6 +1,6 @@
 # TMDF 2.9.0 — publishing handoff (binaries only)
 
-حزمة تسليم للنشر فقط، بدون السورس كود أو مفاتيح التوقيع الخاصة. ملفات التنزيل موجودة في **Releases**. هذا المستودع خاص؛ يحتاج الناشر دعوة بحساب GitHub لفتحه.
+حزمة تسليم للنشر فقط، بدون السورس كود أو مفاتيح التوقيع الخاصة. ملفات التنزيل موجودة في **Releases**. هذا المستودع متاح للعامة؛ يمكن تنزيل الملفات بدون حساب أو دعوة. مستودع سورس التطبيق منفصل وخاص بالمالك.
 
 This repository is separate from the owner's private source repository. It contains compiled delivery files and publisher instructions only. Do not request access to the source repository for upload-only work.
 
