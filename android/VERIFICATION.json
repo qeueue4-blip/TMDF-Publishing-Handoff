@@ -1,0 +1,8 @@
+{
+  "file": "TMDF-2.9.0-play-release.aab",
+  "sha256": "9a0195fbb3975402064de020fd35161150fe1a19182e5818bc849af7870da49f",
+  "bytes": 61021578,
+  "signedEntriesVerified": 507,
+  "cmsSignatureValid": true,
+  "certificate": "SHA256 Fingerprint=02:BE:0A:F9:7F:06:79:D5:9B:36:4D:64:65:79:EE:D2:2A:C2:E3:F9:2A:A0:DD:5C:E7:22:84:2D:3C:6B:83:F3\nsubject= /C=EG/ST=Cairo/L=Cairo/O=Recovery City/OU=TMDF/CN=Ahmed Samir\nnotBefore=Jul 16 12:44:14 2026 GMT\nnotAfter=Dec  1 12:44:14 2053 GMT\n"
+}

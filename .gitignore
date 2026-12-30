@@ -1,0 +1,10 @@
+*.aab
+*.apk
+*.ipa
+*.xcarchive/
+*.zip
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+.DS_Store
